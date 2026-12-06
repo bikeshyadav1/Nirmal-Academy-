@@ -1,258 +1,52 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ne">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171714">
-  <meta name="description" content="Explore our premium restaurant digital menu">
-
-  <title>The Restaurant | Digital Menu</title>
-
-  <link rel="stylesheet" href="style.css">
-
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14532d"><meta name="description" content="बसबरिया युवा क्लब — युवा जागौँ, समाज बदलौँ।">
+  <title>बसबरिया युवा क्लब | Basbariya Yuwa Club</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-<header class="header">
-  <a href="index.html" class="brand">
-    <span class="brand-icon">✦</span>
-    <span id="restaurantName">THE RESTAURANT</span>
-  </a>
-
-  <div class="header-right">
-    <span class="status"><i></i> DIGITAL MENU</span>
-    <a href="?admin=1" class="admin-link">Admin</a>
-  </div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">BYC</span><span><b data-en="Basbariya Yuwa Club" data-np="बसबरिया युवा क्लब">बसबरिया युवा क्लब</b><small data-en="Youth • Unity • Progress" data-np="युवा • एकता • प्रगति">युवा • एकता • प्रगति</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav"><a href="#home" data-en="Home" data-np="गृहपृष्ठ">गृहपृष्ठ</a><a href="#about" data-en="About" data-np="हाम्रो बारेमा">हाम्रो बारेमा</a><a href="#gallery" data-en="Gallery" data-np="ग्यालरी">ग्यालरी</a><a href="#contact" data-en="Contact" data-np="सम्पर्क">सम्पर्क</a></nav>
+  <div class="nav-actions"><button class="icon-btn" id="langBtn">EN</button><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☾</button><a class="btn btn-small" href="registration.html" data-en="Register Now" data-np="दर्ता गर्नुहोस्">दर्ता गर्नुहोस्</a></div>
 </header>
 
-<!-- CUSTOMER MENU -->
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div><div class="hero-content">
+    <div class="logo-seal" aria-label="Basbariya Yuwa Club logo placeholder"><span>BYC</span><small>EST. 2082</small></div>
+    <p class="eyebrow" data-en="A COMMUNITY OF YOUNG changemakers" data-np="सकारात्मक परिवर्तनका लागि युवाहरूको साझा अभियान">सकारात्मक परिवर्तनका लागि युवाहरूको साझा अभियान</p>
+    <h1 data-en="Basbariya Yuwa Club" data-np="बसबरिया युवा क्लब">बसबरिया युवा क्लब</h1>
+    <p class="hero-slogan" data-en="Empowering Youth, Transforming Society" data-np="युवा जागौँ, समाज बदलौँ।">युवा जागौँ, समाज बदलौँ।</p>
+    <p class="hero-intro" data-en="Together for leadership, sports, service and a stronger community." data-np="नेतृत्व, खेलकुद, सामाजिक सेवा र समुन्नत समुदायका लागि हामी सबै एकसाथ।">नेतृत्व, खेलकुद, सामाजिक सेवा र समुन्नत समुदायका लागि हामी सबै एकसाथ।</p>
+    <div class="datetime-panel"><div><span data-en="NEPALI DATE" data-np="नेपाली मिति">नेपाली मिति</span><strong id="nepaliDate">लोड हुँदैछ...</strong></div><div><span data-en="DATE & TIME · NPT" data-np="अंग्रेजी मिति र समय · NPT">अंग्रेजी मिति र समय · NPT</span><strong id="englishDate">--</strong><strong id="clock">--:--:--</strong></div></div>
+    <div class="countdown-wrap"><p class="eyebrow" data-en="OUR NEXT EVENT" data-np="हाम्रो आगामी कार्यक्रम">हाम्रो आगामी कार्यक्रम</p><h2 id="eventTitle" data-en="Community events coming soon" data-np="कार्यक्रम चाँडै सार्वजनिक हुनेछ">कार्यक्रम चाँडै सार्वजनिक हुनेछ</h2><p id="eventMeta" class="event-meta"></p><div class="countdown" id="countdown"><div><b id="days">--</b><span data-en="Days" data-np="दिन">दिन</span></div><div><b id="hours">--</b><span data-en="Hours" data-np="घण्टा">घण्टा</span></div><div><b id="minutes">--</b><span data-en="Minutes" data-np="मिनेट">मिनेट</span></div><div><b id="seconds">--</b><span data-en="Seconds" data-np="सेकेन्ड">सेकेन्ड</span></div></div></div>
+    <div class="hero-buttons"><a class="btn" href="registration.html" data-en="Register Now ↗" data-np="अहिले दर्ता गर्नुहोस् ↗">अहिले दर्ता गर्नुहोस् ↗</a><a class="btn btn-outline" href="#verify" data-en="Verify Pass" data-np="पास प्रमाणित गर्नुहोस्">पास प्रमाणित गर्नुहोस्</a></div>
+  </div><a href="#welcome" class="scroll-cue">SCROLL TO EXPLORE ↓</a>
+</section>
 
-<main id="customerPage">
+<section class="section welcome" id="welcome"><div class="section-kicker" data-en="WHO WE ARE" data-np="हामी को हौँ">हामी को हौँ</div><div class="welcome-grid"><div><h2 data-en="Small actions.<br>Lasting impact." data-np="सानो प्रयास।<br>दिगो परिवर्तन।">सानो प्रयास।<br>दिगो परिवर्तन।</h2></div><p data-en="Basbariya Yuwa Club is a community-led youth organization built around unity, leadership, sports and service. We bring local energy and ideas together to create meaningful opportunities for our village." data-np="बसबरिया युवा क्लब युवाहरूको एकता, नेतृत्व विकास, खेलकुद तथा सामाजिक सेवामा आधारित समुदायमुखी संस्था हो। गाउँको विकासका लागि स्थानीय ऊर्जा, सीप र विचारलाई एउटै अभियानमा जोड्नु हाम्रो उद्देश्य हो।">बसबरिया युवा क्लब युवाहरूको एकता, नेतृत्व विकास, खेलकुद तथा सामाजिक सेवामा आधारित समुदायमुखी संस्था हो। गाउँको विकासका लागि स्थानीय ऊर्जा, सीप र विचारलाई एउटै अभियानमा जोड्नु हाम्रो उद्देश्य हो।</p></div></section>
 
-  <section class="hero">
-    <div class="hero-content">
-      <span class="eyebrow">WELCOME TO OUR RESTAURANT</span>
+<section class="section president-section"><div class="section-heading"><div class="section-kicker" data-en="A MESSAGE FROM LEADERSHIP" data-np="नेतृत्वबाट सन्देश">नेतृत्वबाट सन्देश</div><h2 data-en="Together, we move forward." data-np="एकताबद्ध भएर अघि बढौँ।">एकताबद्ध भएर अघि बढौँ।</h2></div><div class="president-card"><div class="president-photo" id="presidentPhoto"><span>AB</span></div><div class="president-copy"><span class="tag" data-en="PRESIDENT'S MESSAGE" data-np="अध्यक्षको सन्देश">अध्यक्षको सन्देश</span><blockquote id="presidentMessage" data-en="Our club is a shared platform for youth unity, leadership development, social service and positive change. Let us connect the abilities and creativity of young people with the development of our community." data-np="बसबरिया युवा क्लब युवाहरूको एकता, नेतृत्व विकास, सामाजिक सेवा तथा सकारात्मक परिवर्तनको साझा अभियान हो। हाम्रो उद्देश्य युवाहरूको क्षमता र सिर्जनशीलतालाई समाज विकासमा जोड्नु हो। सबै युवाहरूलाई यस अभियानमा जोडिन हार्दिक अनुरोध गर्दछु।">बसबरिया युवा क्लब युवाहरूको एकता, नेतृत्व विकास, सामाजिक सेवा तथा सकारात्मक परिवर्तनको साझा अभियान हो। हाम्रो उद्देश्य युवाहरूको क्षमता र सिर्जनशीलतालाई समाज विकासमा जोड्नु हो। सबै युवाहरूलाई यस अभियानमा जोडिन हार्दिक अनुरोध गर्दछु।</blockquote><div class="signature">Abishek Yadav</div><b>Abishek Yadav</b><small data-en="President, Basbariya Yuwa Club" data-np="अध्यक्ष, बसबरिया युवा क्लब">अध्यक्ष, बसबरिया युवा क्लब</small></div></div></section>
 
-      <h1>Good Food.<br><span>Great Moments.</span></h1>
+<section class="section registration-promo"><div class="registration-promo-card"><div><div class="section-kicker" data-en="BE PART OF THE CHANGE" data-np="परिवर्तनको हिस्सा बन्नुहोस्">परिवर्तनको हिस्सा बन्नुहोस्</div><h2 data-en="Your place in the next event starts here." data-np="आगामी कार्यक्रममा तपाईंको सहभागिता यहीँबाट सुरु हुन्छ।">आगामी कार्यक्रममा तपाईंको सहभागिता यहीँबाट सुरु हुन्छ।</h2><p data-en="Complete our secure event registration form and receive a unique digital pass." data-np="सुरक्षित दर्ता फाराम भर्नुहोस् र आफ्नो डिजिटल पास प्राप्त गर्नुहोस्।">सुरक्षित दर्ता फाराम भर्नुहोस् र आफ्नो डिजिटल पास प्राप्त गर्नुहोस्।</p></div><a class="btn" href="registration.html" data-en="Open registration ↗" data-np="दर्ता फाराम खोल्नुहोस् ↗">दर्ता फाराम खोल्नुहोस् ↗</a></div></section>
 
-      <p>Discover delicious dishes, freshly prepared for you.</p>
+<section class="section verify-section" id="verify"><div class="verify-box"><div><div class="section-kicker" data-en="ALREADY REGISTERED?" data-np="पहिले नै दर्ता गर्नुभएको छ?">पहिले नै दर्ता गर्नुभएको छ?</div><h2 data-en="Verify your event pass" data-np="आफ्नो कार्यक्रम पास प्रमाणित गर्नुहोस्">आफ्नो कार्यक्रम पास प्रमाणित गर्नुहोस्</h2><p data-en="Enter your unique pass ID to check its current status." data-np="पासको अवस्था जाँच गर्न आफ्नो युनिक पास ID राख्नुहोस्।">पासको अवस्था जाँच गर्न आफ्नो युनिक पास ID राख्नुहोस्।</p></div><form id="verifyForm"><label><span data-en="Pass ID" data-np="पास ID">पास ID</span><input name="passId" placeholder="BYC-XXXXXXXX" required></label><button class="btn" type="submit" data-en="Verify Pass" data-np="प्रमाणित गर्नुहोस्">प्रमाणित गर्नुहोस्</button><p id="verifyStatus" class="form-status"></p></form></div></section>
 
-      <div class="table-badge" id="tableBadge" hidden>
-        YOUR TABLE
-        <strong id="tableNumber"></strong>
-      </div>
+<section class="section notices-section"><div class="section-heading"><div class="section-kicker" data-en="STAY CONNECTED" data-np="सूचनासँग जोडिनुहोस्">सूचनासँग जोडिनुहोस्</div><h2 data-en="Latest notices" data-np="नवीनतम सूचनाहरू">नवीनतम सूचनाहरू</h2></div><div class="notice-grid" id="noticeList"><div class="empty-card" data-en="Notices will appear here." data-np="सूचनाहरू यहाँ देखिनेछन्।">सूचनाहरू यहाँ देखिनेछन्।</div></div></section>
 
-      <a href="#menu" class="hero-button">Explore Menu ↓</a>
-    </div>
-  </section>
+<section class="section gallery-section" id="gallery"><div class="section-heading row-heading"><div><div class="section-kicker" data-en="MOMENTS THAT UNITE US" data-np="हामीलाई जोड्ने सम्झनाहरू">हामीलाई जोड्ने सम्झनाहरू</div><h2 data-en="Our activities & memories" data-np="हाम्रा गतिविधि र सम्झनाहरू">हाम्रा गतिविधि र सम्झनाहरू</h2></div><a class="text-link" href="#contact" data-en="Share your photos ↗" data-np="तस्बिर पठाउनुहोस् ↗">तस्बिर पठाउनुहोस् ↗</a></div><div class="gallery-grid" id="galleryGrid"><div class="gallery-placeholder">COMMUNITY · SPORTS · CULTURE</div><div class="gallery-placeholder">YOUTH · UNITY · SERVICE</div><div class="gallery-placeholder">BASBARIYA · OUR HOME</div></div></section>
 
-  <section class="menu-section" id="menu">
+<section class="section about-section" id="about"><div class="about-image"><div class="image-caption">BASBARIYA · SARLAHI · NEPAL</div></div><div class="about-copy"><div class="section-kicker" data-en="ROOTED IN OUR COMMUNITY" data-np="आफ्नो समुदायसँग जोडिएको">आफ्नो समुदायसँग जोडिएको</div><h2 data-en="Our village. Our people. Our future." data-np="हाम्रो गाउँ। हाम्रा मानिस। हाम्रो भविष्य।">हाम्रो गाउँ। हाम्रा मानिस। हाम्रो भविष्य।</h2><p data-en="We believe strong communities grow when young people are heard, included and empowered. Through sports, cultural activities, volunteering and local initiatives, we aim to build a more connected and capable Basbariya." data-np="युवाहरूको आवाज सुनिने, सहभागिता हुने र उनीहरू सशक्त बन्ने वातावरणमा बलियो समुदाय निर्माण हुन्छ भन्ने हाम्रो विश्वास छ। खेलकुद, सांस्कृतिक कार्यक्रम, स्वयंसेवा र स्थानीय पहलमार्फत अझ एकताबद्ध र सक्षम बसबरिया निर्माण गर्ने हाम्रो लक्ष्य हो।">युवाहरूको आवाज सुनिने, सहभागिता हुने र उनीहरू सशक्त बन्ने वातावरणमा बलियो समुदाय निर्माण हुन्छ भन्ने हाम्रो विश्वास छ। खेलकुद, सांस्कृतिक कार्यक्रम, स्वयंसेवा र स्थानीय पहलमार्फत अझ एकताबद्ध र सक्षम बसबरिया निर्माण गर्ने हाम्रो लक्ष्य हो।</p><div class="values"><div><b>01</b><span data-en="Youth leadership" data-np="युवा नेतृत्व">युवा नेतृत्व</span></div><div><b>02</b><span data-en="Community service" data-np="सामाजिक सेवा">सामाजिक सेवा</span></div><div><b>03</b><span data-en="Sports & culture" data-np="खेलकुद र संस्कृति">खेलकुद र संस्कृति</span></div></div></div></section>
 
-    <div class="section-heading">
-      <div>
-        <span class="eyebrow">OUR SELECTION</span>
-        <h2>Explore Our Menu</h2>
-        <p>Discover something delicious today.</p>
-      </div>
-
-      <span id="menuCount">0 dishes</span>
-    </div>
-
-    <div class="search-box">
-      <span>⌕</span>
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Search your favourite food..."
-      >
-    </div>
-
-    <div class="categories" id="categories"></div>
-
-    <div class="menu-grid" id="menuGrid"></div>
-
-    <div class="empty-state" id="emptyState" hidden>
-      <span>🍽️</span>
-      <h3>No dishes found</h3>
-      <p>Try another search or category.</p>
-    </div>
-
-  </section>
-
+<section class="section contact-section" id="contact"><div class="section-heading"><div class="section-kicker" data-en="LET'S CONNECT" data-np="सम्पर्कमा रहौँ">सम्पर्कमा रहौँ</div><h2 data-en="Have an idea? Talk to us." data-np="केही सुझाव छ? हामीसँग कुरा गर्नुहोस्।">केही सुझाव छ? हामीसँग कुरा गर्नुहोस्।</h2></div><div class="contact-grid"><div class="contact-info"><div><small data-en="VISIT US" data-np="ठेगाना">ठेगाना</small><b data-en="Basbariya, Sarlahi, Nepal" data-np="बसबरिया, सर्लाही, नेपाल">बसबरिया, सर्लाही, नेपाल</b></div><div><small data-en="CALL US" data-np="फोन">फोन</small><b>080000000</b></div><div><small>EMAIL</small><b>basbitraya334@gmail.com</b></div><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Basbariya%2C+Sarlahi%2C+Nepal">Open location in Google Maps ↗</a></div><form id="contactForm" class="contact-form"><label><span data-en="Your name" data-np="तपाईंको नाम">तपाईंको नाम</span><input name="name" required></label><label><span data-en="Email or phone" data-np="इमेल वा फोन">इमेल वा फोन</span><input name="reply" required></label><label><span data-en="Your message" data-np="तपाईंको सन्देश">तपाईंको सन्देश</span><textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit" data-en="Send message →" data-np="सन्देश पठाउनुहोस् →">सन्देश पठाउनुहोस् →</button><p id="contactStatus" class="form-status"></p></form></div></section>
 </main>
-
-<!-- ADMIN DASHBOARD -->
-
-<main class="admin-page" id="adminPage" hidden>
-
-  <div class="admin-heading">
-    <div>
-      <span class="eyebrow">RESTAURANT MANAGEMENT</span>
-      <h1>Admin Dashboard</h1>
-    </div>
-
-    <a href="index.html" class="back-link">← View Menu</a>
-  </div>
-
-  <!-- LOGIN -->
-
-  <section class="admin-card login-card" id="loginBox">
-    <h2>Administrator Login</h2>
-    <p>Enter your administrator PIN to continue.</p>
-
-    <form id="loginForm">
-      <input
-        type="password"
-        id="adminPin"
-        placeholder="Enter admin PIN"
-        required
-      >
-
-      <button class="primary-btn" type="submit">Login</button>
-    </form>
-
-    <p class="message" id="loginMessage"></p>
-  </section>
-
-  <!-- DASHBOARD CONTENT -->
-
-  <div id="dashboard" hidden>
-
-    <div class="dashboard-actions">
-      <h2>Overview</h2>
-      <button class="logout-btn" id="logoutBtn">Logout</button>
-    </div>
-
-    <div class="stats">
-      <div class="stat-card">
-        <span>Total Food Items</span>
-        <strong id="totalDishes">0</strong>
-      </div>
-
-      <div class="stat-card">
-        <span>Available Items</span>
-        <strong id="availableDishes">0</strong>
-      </div>
-    </div>
-
-    <!-- FOOD FORM -->
-
-    <section class="admin-card">
-
-      <h2 id="formTitle">Add New Food</h2>
-
-      <form id="foodForm">
-
-        <input type="hidden" id="editId">
-
-        <label>Food Name</label>
-        <input
-          type="text"
-          id="foodName"
-          placeholder="Chicken Momo"
-          required
-        >
-
-        <label>Category</label>
-        <input
-          type="text"
-          id="foodCategory"
-          placeholder="Momo, Pizza, Drinks..."
-          required
-        >
-
-        <label>Price (NPR)</label>
-        <input
-          type="number"
-          id="foodPrice"
-          min="0"
-          step="0.01"
-          placeholder="250"
-          required
-        >
-
-        <label>Food Image URL</label>
-        <input
-          type="url"
-          id="foodImage"
-          placeholder="https://example.com/food.jpg"
-        >
-
-        <label>Description</label>
-        <textarea
-          id="foodDescription"
-          placeholder="Describe your delicious food..."
-          required
-        ></textarea>
-
-        <label>Food Type</label>
-        <select id="foodType">
-          <option value="Veg">Vegetarian</option>
-          <option value="Non-Veg">Non-Vegetarian</option>
-        </select>
-
-        <label class="checkbox-label">
-          <input type="checkbox" id="foodAvailable" checked>
-          Available for customers
-        </label>
-
-        <div class="form-buttons">
-          <button class="primary-btn" type="submit">Save Food</button>
-          <button class="secondary-btn" type="button" id="cancelEdit" hidden>
-            Cancel
-          </button>
-        </div>
-
-      </form>
-
-      <p id="foodMessage" class="message"></p>
-
-    </section>
-
-    <!-- FOOD LIST -->
-
-    <section class="admin-card">
-      <h2>Manage Food Items</h2>
-      <div id="adminFoodList"></div>
-    </section>
-
-    <!-- QR GENERATOR -->
-
-    <section class="admin-card">
-      <h2>Table QR Generator</h2>
-
-      <p class="description">
-        Generate a separate QR code for every restaurant table.
-      </p>
-
-      <label>Number of Tables</label>
-      <input type="number" id="tableCount" min="1" max="100" value="10">
-
-      <button class="primary-btn" id="generateQR" type="button">
-        Generate QR Codes
-      </button>
-
-      <div class="qr-container" id="qrContainer"></div>
-
-    </section>
-
-  </div>
-
-</main>
-
-<footer>
-  <h3 id="footerName">THE RESTAURANT</h3>
-  <p>Made with care. Served with love.</p>
-  <small>© <span id="year"></span> All Rights Reserved.</small>
-</footer>
-
-<script src="script.js"></script>
-
-</body>
-</html>
+<footer><div class="footer-brand"><span class="brand-mark">BYC</span><div><b>बसबरिया युवा क्लब</b><small>युवा जागौँ, समाज बदलौँ।</small></div></div><p data-en="Growing together, serving our community." data-np="सँगै अघि बढौँ, आफ्नो समुदायको सेवा गरौँ।">सँगै अघि बढौँ, आफ्नो समुदायको सेवा गरौँ।</p><div class="footer-bottom"><span>© 2026 Basbariya Yuwa Club. All Rights Reserved.</span><a href="#home" data-en="Back to top ↑" data-np="माथि जानुहोस् ↑">माथि जानुहोस् ↑</a><a href="admin.html">Admin</a></div></footer>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body></html>
